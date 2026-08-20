@@ -61,4 +61,4 @@ BS Computer Science, University of Sindh, Jamshoro
 
 ## 🔗 Submission
 - Internship: Hex Softwares Pvt. Ltd. – Task 02 (Data Analytics)
-- LinkedIn: Project completion post tagging **@HexSoftwares**
+
